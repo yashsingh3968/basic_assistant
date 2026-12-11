@@ -1,5 +1,7 @@
 # Chaos
 
+This repository contains the base prototype for Chaos.
+
 Chaos is a Windows voice assistant you start manually. Run `.\.venv\Scripts\python.exe chaos.py` from the project folder when you want it to listen; its microphone listener stops when you close the window. Minimizing the window leaves it running, so use the **X** or **Exit** to stop it.
 
 ## First run
