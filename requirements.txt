@@ -1,0 +1,6 @@
+sounddevice
+numpy
+sherpa-onnx==2.0.3
+vosk==0.3.45
+pillow>=11
+faster-whisper>=1.2.1,<2

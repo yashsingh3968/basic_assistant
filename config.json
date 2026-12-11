@@ -1,0 +1,49 @@
+{
+  "apps": {
+  },
+  "native_apps": [
+    "Claude"
+  ],
+  "projects": {
+    "my Chaos project": "."
+  },
+  "app_aliases": {
+    "Cloud": "Claude"
+  },
+  "folder_aliases": {
+    "your project": "Yash project"
+  },
+  "speech_recognition": {
+    "backend": "faster-whisper",
+    "model": "models/faster-whisper-tiny.en",
+    "download_root": "models/faster-whisper-cache",
+    "language": "en",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "beam_size": 3,
+    "keep_model_loaded": true
+  },
+  "wake_listening": {
+    "enabled": true,
+    "backend": "vosk",
+    "silence_timeout_seconds": 1.2,
+    "command_start_timeout_seconds": 5,
+    "voice_rms_threshold": 0.008,
+    "pre_roll_seconds": 1.5
+  },
+  "folder_search_roots": [
+    "%USERPROFILE%\\Desktop",
+    "%USERPROFILE%\\Documents",
+    "%USERPROFILE%\\Downloads",
+    "G:\\"
+  ],
+  "assistant": {
+    "enabled": true,
+    "backend": "ollama",
+    "endpoint": "http://127.0.0.1:11434/api/chat",
+    "model": "qwen3.5:2b",
+    "request_timeout_seconds": 30,
+    "keep_alive": 0
+  }
+}
